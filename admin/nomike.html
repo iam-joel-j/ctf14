@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Lost in the Upside Down</title>
+    <style>
+        body {
+            background: linear-gradient(to bottom, #000000, #1a1a1a);
+            color: #ff4444;
+            font-family: 'Courier New', monospace;
+            height: 100vh;
+            margin: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+            text-align: center;
+        }
+
+        h1 {
+            font-size: 4em;
+            animation: flicker 1.5s infinite;
+            text-shadow: 0 0 5px #ff4444;
+        }
+
+        p {
+            font-size: 1.4em;
+            max-width: 600px;
+            opacity: 0.8;
+        }
+
+        img {
+            width: 220px;
+            margin-top: 30px;
+            filter: grayscale(100%) brightness(0.8);
+            animation: float 4s ease-in-out infinite;
+        }
+
+        a {
+            color: #ff8888;
+            margin-top: 20px;
+            display: inline-block;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        a:hover {
+            color: #ffffff;
+        }
+
+        @keyframes flicker {
+            0%, 100% { opacity: 1; }
+            50% { opacity: 0.4; }
+        }
+
+        @keyframes float {
+            0% { transform: translateY(0); }
+            50% { transform: translateY(-10px); }
+            100% { transform: translateY(0); }
+        }
+    </style>
+</head>
+<body>
+    <h1>404 - Path Not Found</h1>
+    <p>Mike wandered into the Upside Down... and now he's lost. <br> There's nothing here.</p>
+
+    <!-- Optional: Replace with your own image -->
+    <img src="https://www.denofgeek.com/wp-content/uploads/2022/09/StrangerThings_StrangerThings4_9_00_35_07_16.jpg?resize=768%2C432" alt="Lost Mike Image" height="220px" width="1000px">
+
+  
+</body>
+</html>
