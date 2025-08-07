@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Map of Hawkins</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      background: url('https://cdn.wallpapersafari.com/91/2/i2yDgN.jpg') no-repeat center center fixed;
+      background-size: cover;
+      font-family: sans-serif;
+    }
+
+    .button-container {
+      position: absolute;
+      top: 60%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      display: flex;
+      gap: 15px;
+    }
+
+    .char-button {
+      padding: 12px 18px;
+      font-weight: bold;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 14px;
+      color: white;
+    }
+
+    .char-button.mike { background-color: #2196F3; }
+    .char-button.nancy { background-color: #f44336; }
+    .char-button.steve { background-color: #4CAF50; }
+    .char-button.eleven { background-color: #9C27B0; }
+    .char-button.lucas { background-color: #FF9800; }
+  </style>
+</head>
+<body>
+
+  <div class="button-container">
+    <button class="char-button mike" onclick="window.location.href='nomike.html'">mike</button>
+    <button class="char-button nancy" onclick="window.location.href='nancy.html'">Nancy</button>
+    <button class="char-button steve" onclick="window.location.href='steve.html'">Steve</button>
+    <button class="char-button eleven" onclick="window.location.href='eleven.html'">Eleven</button>
+    <button class="char-button lucas" onclick="window.location.href='lucas.html'">Lucas</button>
+  </div>
+
+</body>
+</html>
